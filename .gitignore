@@ -39,3 +39,34 @@
 
 # debug information files
 *.dwo
+
+# 编译生成的文件
+build/
+*.exp
+
+# 临时文件
+*.tmp
+*.temp
+
+# IDE文件
+.vscode/
+.idea/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 日志文件
+*.log
+
+# 测试文件
+test*.txt
+test_dir/
+
+# 构建脚本生成的文件
+*.bat.bak
+*.sh.bak
