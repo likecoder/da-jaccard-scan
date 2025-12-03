@@ -1,0 +1,1 @@
+The quick brown fox jumps over the lazy dog. This is a sample document for testing the text similarity calculation tool. It contains several sentences that will be used as the source for comparison.
